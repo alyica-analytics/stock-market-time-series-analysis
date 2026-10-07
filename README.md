@@ -2,6 +2,10 @@
 A Python time series analysis project that examines five years of historical stock data to identify companies with the strongest balance of growth and stability. 
 ## Project Overview
 This project analyzes five years of historical stock market data for large publicly traded companies to identify which companies showed the strongest growth while maintaining price stability. The analysis compares company performance using daily return volatility, stock price appreciation, and an overall ranking that balances growth and stability, implemented in Python with financial performance metrics. 
+## Interactive Dashboard
+An interactive dashboard that visualizes stock market data to examine price trends, compare stock performance, and explore changes over time.
+
+[View the Stock Market Time Series Analysis Dashboard on Tableau Public](https://public.tableau.com/views/StockMarketAnalysisGrowthStability/StockMarketAnalysisGrowthStability?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ## Business Question
 **Which companies experienced the most growth and stability over the past five years?**
 ## Dataset
